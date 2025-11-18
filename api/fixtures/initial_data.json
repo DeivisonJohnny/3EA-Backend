@@ -1,0 +1,18 @@
+[
+  {
+    "model": "api.pessoa",
+    "pk": 1,
+    "fields": {
+      "nome": "Carlos",
+      "email": "carlos@email.com"
+    }
+  },
+  {
+    "model": "api.pessoa",
+    "pk": 2,
+    "fields": {
+      "nome": "João",
+      "email": "joão@email.com"
+    }
+  }
+]
